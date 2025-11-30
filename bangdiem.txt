@@ -1,0 +1,8 @@
+ưin,2
+w,3
+q,1
+s,1
+vaicagame,4
+vui cho choi,4
+moi1,1
+123,1
